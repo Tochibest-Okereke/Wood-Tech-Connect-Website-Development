@@ -1,0 +1,6 @@
+{
+  "name": "Wood-Tech Connect",
+  "description": "The high-converting marketplace connecting contractors with skilled artisans and construction workers in carpentry, roofing, furniture-making, and specialized trades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
